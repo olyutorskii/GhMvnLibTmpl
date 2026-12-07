@@ -6,7 +6,7 @@
 
 <!--
     Checkstyle modules
-    for Checkstyle 14.2.0 or later
+    for Checkstyle 14.4.0 or later
 
     [ https://checkstyle.org/ ]
 
@@ -170,10 +170,12 @@
         <module name="EmptyStatement" />
         <module name="EqualsAvoidNull" />
         <module name="EqualsHashCode" />
+        <module name="ExceptionThrowShouldUseContext" />
         <module name="ExplicitInitialization" />
         <module name="ExpressionOverBlockLambda" />
         <module name="FallThrough" />
         <module name="FinalLocalVariable" />
+        <module name="FinalPatternVariable" />
         <module name="HiddenField">
             <property name="ignoreConstructorParameter" value="true" />
             <property name="ignoreSetter" value="true" />
@@ -202,6 +204,7 @@
         <module name="NestedIfDepth" />
         <module name="NestedTryDepth" />
         <module name="NoArrayTrailingComma" />
+        <module name="NoCauseGetMessageInExceptionConstructor" />
         <module name="NoClone" />
         <module name="NoEnumTrailingComma" />
         <module name="NoFinalizer" />
@@ -210,6 +213,7 @@
         <module name="PackageDeclaration" />
         <module name="ParameterAssignment" />
         <module name="PatternVariableAssignment" />
+        <module name="RedundantThis" />
         <module name="RequireThis">
             <property name="checkMethods" value="false" />
             <property name="validateOnlyOverlapping" value="false" />
@@ -257,6 +261,7 @@
     <!-- Javadoc Comments -->
 
         <module name="AtclauseOrder" />
+        <module name="BlockCommentEndPosition" />
         <module name="IllegalBlockTag" />
         <module name="InappropriateJavadocBlockTagsOnField" />
         <module name="InappropriateJavadocBlockTagsOnPackage" />
@@ -279,6 +284,7 @@
         <module name="JavadocTagContinuationIndentation" />
         <module name="JavadocThrowsOrder" />
         <module name="JavadocType" />
+        <module name="JavadocUtilizingTrailingSpace" />
         <module name="JavadocVariable">
             <property name="accessModifiers" value="public, protected, package" />
         </module>
@@ -313,6 +319,7 @@
             <property name="allowIfAllCharactersEscaped" value="true" />
             <property name="allowNonPrintableEscapes" value="true" />
         </module>
+        <module name="ClassHeaderWrapOpenjdk" />
         <module name="CommentsIndentation" />
         <module name="DescendantToken" />
         <module name="FinalParameters" />
@@ -340,6 +347,7 @@
         <module name="InterfaceMemberImpliedModifier" />
         <module name="ModifierOrder" />
         <module name="RedundantModifier" />
+        <module name="RedundantModifierCompactSource" />
 
 
     <!-- Modules -->
@@ -411,6 +419,7 @@
         <module name="EmptyLineSeparator">
             <property name="allowNoEmptyLineBetweenFields" value="true" />
         </module>
+        <module name="EmptyLineWrappingInBlock" />
         <module name="GenericWhitespace" />
         <module name="MethodParamPad" />
         <module name="NoLineWrap" />
@@ -419,6 +428,7 @@
             <property name="allowLineBreaks" value="true" />
         </module>
         <module name="NoWhitespaceBeforeCaseDefaultColon" />
+        <module name="OpenjdkMethodParameterAlignment" />
         <module name="OperatorWrap" />
         <module name="ParenPad" />
         <module name="SeparatorWrap" />
